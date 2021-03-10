@@ -9,6 +9,8 @@
 | email           | string   | not null, indexed, unique |
 | password_digest | string   | not null                  |
 | session_token   | string   | not null, indexed, unique |
+| profile_image_url       | string   | not null                  |
+| channel_image_url       | string   | not null                  |
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
 <br />
@@ -20,6 +22,7 @@
 | title       | string   | not null                       |
 | description | string   | not null                       |
 | uploader_id | integer  | not null, foreign key, indexed |
+| video_url   | string   | not null                       |
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
 <br />
