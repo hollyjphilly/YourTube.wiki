@@ -6,6 +6,6 @@
 ## Design Documents
 * [MVP List](https://github.com/hollyjphilly/YourTube/wiki/MVP-List)
 * [Schema](https://github.com/hollyjphilly/YourTube/wiki/Schema)
-* _Sample State (coming soon)_
+* [Sample State](https://github.com/hollyjphilly/YourTube/wiki/Sample-State)
 * _Frontend Routes and Components (coming soon)_
 * _Backend Routes (coming soon)_
