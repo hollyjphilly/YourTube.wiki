@@ -18,7 +18,8 @@
                 title: "Cat Fails",
                 description: "Watch my cat defy gravity!",
                 uploader_id: 1,
-                video_url: "https://www.videohost.com/12345.mp4"
+                video_url: "https://www.videohost.com/12345.mp4",
+                thumbnail_url: "https://image.image.com/2345867.jpg"
             },
             //...
         },
