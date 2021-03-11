@@ -20,52 +20,59 @@
     * Settings button
 
 * `Main`
-  * inner components dependent on routes below
-  * default `VideoIndex`
+  * `VideoIndex`
     * `VideoIndexItem`
+
+`/search?q=:searchTerm`
+* filter `VideoIndexItem`s based on searchTerm
+
+`/feed/trending`
+* filter `VideoIndexItem`s based on # of views
+
+`/feed/likedvideos`
+* filter `VideoIndexItem`s based on likes
+
+`/feed/subscriptions`
+*   * `userIndex`
+
+
+
 
 `/watch?v=:videoId`
   * `VideoPlayer`
   * `VideoDetail`
     * `VideoDetailHeadings`  (title, views, upload date)
     * `VideoDetailActions`  (like, unlike, share, report)
-      * `VideoLikes`
     * `UserDetail`  (icon, username, subscribers, subscribe button)
     * `VideoDetailDescription`  (body, show more / less button)
-  * `CommentForm`
+  * `CommentForm`  (icon, input, cancel, comment)
   * `CommentIndex`
-    * `CommentIndexItem`  (profile pic, username, date, body, likes, reply button)
+    * `CommentIndexItem`  (icon, username, date, body, likes, reply button)
   * `RecommendBarIndex`
     * `RecommendBarIndexItem`  (thumbnail, title, username, views, time since upload)
 
-`/feed/trending`  (filter based on # of views)
-  * `VideoIndex`
-    * `VideoIndexItem`
-
-`/feed/subscriptions`  (filter based on subscribes)
-  * `VideoIndex`
-    * `VideoIndexItem`
-
-`/feed/likedvideos`  (filter based on likes)
-  * `VideoIndex`
-    * `VideoIndexItem`
 
 `/account`  (edit page for user account info)
 * `AccountForm`
 
 `/channel/:username`
-* User channel 
+* User channel image
 * `UserDetail`
+* Menu (home, videos, about, etc.)
+* `VideoIndex`
+  * `VideoIndexItem`
+
 
 `/signup`  (exact)
-* AccountForm
+* `AccountForm`
+
 
 `/signin`  (exact)
 * SessionForm
 
+
 `/home`  (redirect to root)
 
 
-
-
+* modal will be used for uploading
 
