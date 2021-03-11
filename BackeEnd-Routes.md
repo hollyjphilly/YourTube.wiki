@@ -20,6 +20,9 @@
 * `POST /api/videos/`
 * `DELETE /api/videos/:id`
 
+### `views`
+* `GET /api/views/`
+
 ### `comments`
 * `POST /api/videos/:video_id/comments`
 * `DELETE /api/comments/:id`
