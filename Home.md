@@ -7,5 +7,5 @@
 * [MVP List](https://github.com/hollyjphilly/YourTube/wiki/MVP-List)
 * [Schema](https://github.com/hollyjphilly/YourTube/wiki/Schema)
 * [Sample State](https://github.com/hollyjphilly/YourTube/wiki/Sample-State)
-* [Frontend Routes and Components](https://github.com/hollyjphilly/YourTube/wiki/Frontend-Routes-and-Components)
+* [FrontEnd Routes and Components](https://github.com/hollyjphilly/YourTube/wiki/Frontend-Routes-and-Components)
 * _Backend Routes (coming soon)_
