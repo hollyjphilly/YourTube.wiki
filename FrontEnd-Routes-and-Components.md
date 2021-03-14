@@ -52,7 +52,7 @@
     * `RecommendBarIndexItem`  (thumbnail, title, username, views, time since upload)
 
 
-`/channel/:username`
+`/channel/:username` (aka user show page)
 * User channel image
 * `UserDetail`
 * Menu (home, videos, about, etc.)
