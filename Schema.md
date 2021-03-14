@@ -3,8 +3,8 @@
 | `column name`     | `datatype` | `details`                   |
 |:----------------|:---------|:--------------------------|
 | id              | bigint   | not null, primary key     |
-| first_name      | string   | not null, indexed, unique |
-| last_name       | string   | not null, indexed, unique |
+| first_name      | string   | not null, indexed         |
+| last_name       | string   | not null, indexed         |
 | username        | string   | not null, indexed, unique |
 | email           | string   | not null, indexed, unique |
 | password_digest | string   | not null                  |
