@@ -12,6 +12,8 @@
 * `GET /api/users` fetch all users
 * `GET /api/users/:id` fetch one user
 * `POST /api/users` create new user
+
+* `PATCH /api/users` (bonus) edit user
 * `DELETE /api/users/:id` (bonus) delete user
 
 ### `videos`
