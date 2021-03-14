@@ -52,9 +52,6 @@
     * `RecommendBarIndexItem`  (thumbnail, title, username, views, time since upload)
 
 
-`/account`  (edit page for user account info)
-* `AccountForm`
-
 `/channel/:username`
 * User channel image
 * `UserDetail`
@@ -66,6 +63,8 @@
 `/signup`  (exact)
 * `AccountForm`
 
+`/account`  (bonus: edit page for user account info)
+* `AccountForm`
 
 `/signin`  (exact)
 * SessionForm
@@ -74,5 +73,9 @@
 `/home`  (redirect to root)
 
 
+
+
 * modal will be used for uploading
+
+
 
