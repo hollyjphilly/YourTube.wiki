@@ -63,17 +63,15 @@
 `/signup`  (exact)
 * `AccountForm`
 
-`/account`  (bonus: edit page for user account info)
+`/account`  (redirect to current user channel)
+
+`/account/edit`  (bonus: edit page for user account info)
 * `AccountForm`
 
 `/signin`  (exact)
 * SessionForm
 
-
 `/home`  (redirect to root)
-
-
-
 
 * modal will be used for uploading
 
