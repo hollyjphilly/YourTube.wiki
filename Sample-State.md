@@ -21,8 +21,17 @@
                 video_url: "https://www.videohost.com/12345.mp4",
                 thumbnail_url: "https://image.image.com/2345867.jpg",
                 viewsCount: 23,
+                views: {
+                          1: { // view object }
+                       },
                 likesCount: 14,
+                likes: {
+                          1: { // like object }
+                       },
                 recentcommentIds: [ 1, 2, 7, 9, ], // takes (up to) the 25 most recent comment ids
+                recentcomments: {
+                                   1: { // comment object }
+                                },
             },
             //...
         }
