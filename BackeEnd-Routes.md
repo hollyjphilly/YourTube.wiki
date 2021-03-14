@@ -1,6 +1,6 @@
 ## HTML
 
-* `GET /StaticPagesController#root`
+* `GET /StaticPagesController#root` home page
 
 ## API Endpoints
 
