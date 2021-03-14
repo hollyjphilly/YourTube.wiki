@@ -22,7 +22,7 @@
                 thumbnail_url: "https://image.image.com/2345867.jpg",
                 viewsCount: 23,
                 likesCount: 14,
-                commentIds: [ 1, 2, 7, 9 ],
+                recentcommentIds: [ 1, 2, 7, 9, ], // takes (up to) the 25 most recent comment ids
             },
             //...
         }
