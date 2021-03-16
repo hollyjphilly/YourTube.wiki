@@ -9,8 +9,8 @@
 | email           | string   | not null, indexed, unique |
 | password_digest | string   | not null                  |
 | session_token   | string   | not null, indexed, unique |
-| profile_image_url       | string   | not null                  |
-| channel_image_url       | string   | not null                  |
+| profile_image_url       | string   |                   |
+| channel_image_url       | string   |                  |
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
 <br />
