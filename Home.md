@@ -1,5 +1,5 @@
 ## Live Demo
-* _View YourTube Live (coming soon)_
+* [View YourTube Live](https://yourtube-hollyphillips.herokuapp.com/#/)
 ***
 
 
