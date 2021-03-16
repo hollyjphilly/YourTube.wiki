@@ -59,17 +59,16 @@
 * `VideoIndex`
   * `VideoIndexItem`
 
+`/signin`  (exact)
+* `SessionForm`
 
 `/signup`  (exact)
 * `AccountForm`
 
-`/account`  (redirect to current user channel)
-
 `/account/edit`  (bonus: edit page for user account info)
 * `AccountForm`
 
-`/signin`  (exact)
-* `AccountForm` (with if else logic based on path)
+`/account`  (redirect to current user channel)
 
 `/home`  (redirect to root)
 
