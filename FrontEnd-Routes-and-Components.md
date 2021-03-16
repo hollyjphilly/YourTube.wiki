@@ -69,7 +69,7 @@
 * `AccountForm`
 
 `/signin`  (exact)
-* SessionForm
+* `AccountForm` (with if else logic based on path)
 
 `/home`  (redirect to root)
 
