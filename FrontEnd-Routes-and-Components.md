@@ -38,7 +38,7 @@
 
 
 
-`/watch?v=:videoId`
+`/watch/:videoId`
   * `VideoPlayer`
   * `VideoDetail`
     * `VideoDetailHeadings`  (title, views, upload date)
