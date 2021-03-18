@@ -41,7 +41,7 @@ has_many :likes,
 has_many :liked_videos,
 * _insert correct thing about polymorphic associations here..._
 * through: :likes,
-* _source: :likeable_id? :likeable_type?_
+* source: :likeable_id? :likeable_type?
 
 has_many :subscriptions,
 * foreign_key: :subscriber_id,
