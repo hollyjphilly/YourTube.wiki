@@ -15,6 +15,8 @@
 | updated_at      | datetime | not null                  |
 <br />
 
+
+
 ## `videos` :arrow_forward:
 | `column name` | `datatype` | `details`                        |
 |:------------|:---------|:-------------------------------|
