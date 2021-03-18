@@ -15,7 +15,43 @@
 | updated_at      | datetime | not null                  |
 <br />
 
+has_many :videos,
+* foreign_key: :uploader_id,
+* class_name: :Video
 
+has_many :views,
+* foreign_key: :viewer_id,
+* class_name: :View
+
+has_many :viewed_videos,
+* through: :views,
+* source: :video 
+
+has_many :comments,
+* foreign_key: :commenter_id,
+* class_name: :Comment 
+
+has_many :comment_replies,
+* foreign_key: :commenter_id,
+* class_name: :Comment 
+
+has_many :likes,
+* foreign_key: :liker_id,
+* class_name: :Like
+
+has_many :liked_videos,
+* _insert correct thing about polymorphic associations here..._
+* through: :likes,
+* _source: :likeable_id? :likeable_type?_
+* _as: :likeable?_
+
+has_many :subscriptions,
+  foreign_key: :subscriber_id,
+  class_name: :Subscribe
+
+has_many :subscribers,
+  foreign_key: :subscribee_id,
+  class_name: :Subscribe
 
 ## `videos` :arrow_forward:
 | `column name` | `datatype` | `details`                        |
@@ -30,15 +66,38 @@
 | updated_at  | datetime | not null                       |
 <br />
 
+belongs_to :user, 
+* foreign_key: :uploader_id,
+* class_name: :User 
+
+has_many :views,
+* foreign_key: :video_id, 
+* class_name: :View
+
+has_many :comments,
+* foreign_key: :video_id, 
+* class_name: :Comment
+
+has_many :likes
+* _insert correct thing about polymorphic associations here..._
+
 ## `views` :tv:
 | `column name`        | `datatype` | `details`                        |
 |:-------------------|:---------|:-------------------------------|
 | id                 | bigint   | not null, primary key          |
 | viewer_id          | integer  | not null, foreign key (users), indexed |
-| viewed_video_id    | integer  | not null, foreign key (videos), indexed |
+| video_id    | integer  | not null, foreign key (videos), indexed |
 | created_at         | datetime | not null                       |
 | updated_at         | datetime | not null                       |
 <br />
+
+belongs_to :user, 
+* foreign_key: :viewer_id,
+* class_name: :User 
+
+belongs_to :video,  
+* foreign_key: :video_id, 
+* class_name: :Video  
 
 ## `comments` :speech_balloon:
 | `column name`       | `datatype` | `details`                        |
@@ -52,25 +111,28 @@
 | updated_at        | datetime | not null                       |
 <br />
 
-## `video_likes` :thumbsup:
+belongs_to :user, 
+* foreign_key: :commenter_id,
+* class_name: :User 
+
+belongs_to :video,  
+* foreign_key: :video_id, 
+* class_name: :Video
+
+## `likes` :thumbsup:
 | `column name` | `datatype` | `details`                                                   |
 |:------------|:---------|:----------------------------------------------------------|
 | id          | bigint   | not null, primary key                                     |
 | liker_id    | integer  | not null, foreign key (users), indexed                            |
-| video_id    | integer  | not null, foreign key (videos), nested index with liker_id, unique |
+| likeable_id    | integer  | not null, foreign key (videos, comments) |
+| likeable_type    | string  | not null, foreign key (videos, comments) |
 | created_at  | datetime | not null                                                  |
 | updated_at  | datetime | not null                                                  |
 <br />
 
-## `comment_likes` :thumbsup:
-| `column name` | `datatype` | `details`                                                   |
-| :---------- |:---------|:----------------------------------------------------------|
-| id          | bigint   | not null, primary key                                     |
-| liker_id    | integer  | not null, foreign key (users), indexed                            |
-| comment_id  | integer  | not null, foreign key (comments), nested index with liker_id, unique |
-| created_at  | datetime | not null                                                  |
-| updated_at  | datetime | not null                                                  |  
-<br />
+belongs_to :likeable
+* _insert correct thing about polymorphic associations here..._
+* polymorphic: true?
   
 ## `subscribes` :ballot_box_with_check:
 | `column name`       | `datatype` | `details`                                                        |
@@ -80,3 +142,12 @@
 | subscribee_id     | integer  | not null, foreign key (users), nested index with subscriber_id, unique |
 | created_at        | datetime | not null                                                       |
 | updated_at        | datetime | not null                                                       |
+<br />
+
+belongs_to: subscriber
+  foreign_key: :subscriber_id,
+  class_name: :User
+
+belongs_to: subscribee
+  foreign_key: :subscribee_id,
+  class_name: :User 
