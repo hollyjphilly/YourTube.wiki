@@ -46,12 +46,12 @@ has_many :liked_videos,
 * _as: :likeable?_
 
 has_many :subscriptions,
-  foreign_key: :subscriber_id,
-  class_name: :Subscribe
+* foreign_key: :subscriber_id,
+* class_name: :Subscribe
 
 has_many :subscribers,
-  foreign_key: :subscribee_id,
-  class_name: :Subscribe
+* foreign_key: :subscribee_id,
+* class_name: :Subscribe
 
 ## `videos` :arrow_forward:
 | `column name` | `datatype` | `details`                        |
@@ -145,9 +145,9 @@ belongs_to :likeable
 <br />
 
 belongs_to: subscriber
-  foreign_key: :subscriber_id,
-  class_name: :User
+* foreign_key: :subscriber_id,
+* class_name: :User
 
 belongs_to: subscribee
-  foreign_key: :subscribee_id,
-  class_name: :User 
+* foreign_key: :subscribee_id,
+* class_name: :User 
