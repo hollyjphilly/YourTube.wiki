@@ -13,7 +13,6 @@
 | channel_image_url       | string   |                  |
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
-<br />
 
 has_many :videos,
 * foreign_key: :uploader_id,
@@ -52,6 +51,7 @@ has_many :subscriptions,
 has_many :subscribers,
 * foreign_key: :subscribee_id,
 * class_name: :Subscribe
+<br />
 
 ## `videos` :arrow_forward:
 | `column name` | `datatype` | `details`                        |
@@ -64,7 +64,6 @@ has_many :subscribers,
 | thumbnail_url   | string   | not null                       |
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
-<br />
 
 belongs_to :user, 
 * foreign_key: :uploader_id,
@@ -80,6 +79,7 @@ has_many :comments,
 
 has_many :likes
 * _insert correct thing about polymorphic associations here..._
+<br />
 
 ## `views` :tv:
 | `column name`        | `datatype` | `details`                        |
@@ -89,7 +89,6 @@ has_many :likes
 | video_id    | integer  | not null, foreign key (videos), indexed |
 | created_at         | datetime | not null                       |
 | updated_at         | datetime | not null                       |
-<br />
 
 belongs_to :user, 
 * foreign_key: :viewer_id,
@@ -98,6 +97,7 @@ belongs_to :user,
 belongs_to :video,  
 * foreign_key: :video_id, 
 * class_name: :Video  
+<br />
 
 ## `comments` :speech_balloon:
 | `column name`       | `datatype` | `details`                        |
@@ -109,7 +109,6 @@ belongs_to :video,
 | video_id          | integer  | not null, foreign key (video), indexed |
 | created_at        | datetime | not null                       |
 | updated_at        | datetime | not null                       |
-<br />
 
 belongs_to :user, 
 * foreign_key: :commenter_id,
@@ -118,6 +117,7 @@ belongs_to :user,
 belongs_to :video,  
 * foreign_key: :video_id, 
 * class_name: :Video
+<br />
 
 ## `likes` :thumbsup:
 | `column name` | `datatype` | `details`                                                   |
@@ -128,11 +128,11 @@ belongs_to :video,
 | likeable_type    | string  | not null, foreign key (videos, comments) |
 | created_at  | datetime | not null                                                  |
 | updated_at  | datetime | not null                                                  |
-<br />
 
 belongs_to :likeable
 * _insert correct thing about polymorphic associations here..._
 * polymorphic: true?
+<br />
   
 ## `subscribes` :ballot_box_with_check:
 | `column name`       | `datatype` | `details`                                                        |
@@ -142,7 +142,6 @@ belongs_to :likeable
 | subscribee_id     | integer  | not null, foreign key (users), nested index with subscriber_id, unique |
 | created_at        | datetime | not null                                                       |
 | updated_at        | datetime | not null                                                       |
-<br />
 
 belongs_to: subscriber
 * foreign_key: :subscriber_id,
