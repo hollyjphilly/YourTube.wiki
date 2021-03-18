@@ -78,7 +78,7 @@ has_many :comments,
 * class_name: :Comment
 
 has_many :likes
-* _insert correct thing about polymorphic associations here..._
+* :as => :likeable
 <br />
 
 ## `views` :tv:
@@ -117,6 +117,9 @@ belongs_to :user,
 belongs_to :video,  
 * foreign_key: :video_id, 
 * class_name: :Video
+
+has_many :likes
+* :as => :likeable
 <br />
 
 ## `likes` :thumbsup:
@@ -130,8 +133,7 @@ belongs_to :video,
 | updated_at  | datetime | not null                                                  |
 
 belongs_to :likeable
-* _insert correct thing about polymorphic associations here..._
-* polymorphic: true?
+* polymorphic: true
 <br />
   
 ## `subscribes` :ballot_box_with_check:
