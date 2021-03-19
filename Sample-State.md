@@ -4,11 +4,11 @@
         users: {
             1: {
                 id: 1,
-                first_name: "John",
-                last_name: "Doe",
+                firstName: "John",
+                lastName: "Doe",
                 username: "BananasaurusRex",
-                profile_image_url: "https://image.image.com/12345.png",
-                channel_image_url: "https://image.image.com/678910.png"
+                profileImage: "https://image.image.com/12345.png",
+                channelImage: "https://image.image.com/678910.png"
             },
             //...
         },
@@ -17,9 +17,9 @@
                 id: 15,
                 title: "Cat Fails",
                 description: "Watch my cat defy gravity!",
-                uploader_id: 1,
-                video_url: "https://www.videohost.com/12345.mp4",
-                thumbnail_url: "https://image.image.com/2345867.jpg",
+                uploaderId: 1,
+                movieFile: "https://www.videohost.com/12345.mp4",
+                thumbnail: "https://image.image.com/2345867.jpg",
                 viewsCount: 23,
                 published: "4 hours ago",
                 likesCount: 14,
