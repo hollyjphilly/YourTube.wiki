@@ -18,7 +18,7 @@
                 title: "Cat Fails",
                 description: "Watch my cat defy gravity!",
                 uploaderId: 1,
-                movieFile: "https://www.videohost.com/12345.mp4",
+                movieURL: "https://www.videohost.com/12345.mp4",
                 thumbnail: "https://image.image.com/2345867.jpg",
                 viewsCount: 23,
                 published: "4 hours ago",
