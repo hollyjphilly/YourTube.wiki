@@ -77,7 +77,7 @@ has_many :comments,
 * class_name: :Comment
 
 has_many :likes,
-* :as => :likeable
+* as: :likeable
 <br />
 
 ## `views` :tv:
@@ -131,7 +131,7 @@ has_one :parent_commenter,
 * source: :commenter
 
 has_many :likes,
-* :as => :likeable
+* as: :likeable
 <br />
 
 ## `likes` :thumbsup:
