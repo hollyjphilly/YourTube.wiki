@@ -59,10 +59,11 @@ has_many :subscribers,
 | title       | string   | not null                       |
 | description | string   | not null                       |
 | uploader_id | integer  | not null, foreign key, indexed |
-| video_url   | string   | not null                       |
-| thumbnail_url   | string   | not null                       |
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
+
+has_one_attached :moviefile 
+has_one_attached :thumbnail
 
 belongs_to :user, 
 * foreign_key: :uploader_id,
