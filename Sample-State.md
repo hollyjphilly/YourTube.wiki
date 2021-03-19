@@ -21,6 +21,7 @@
                 video_url: "https://www.videohost.com/12345.mp4",
                 thumbnail_url: "https://image.image.com/2345867.jpg",
                 viewsCount: 23,
+                published: "4 hours ago",
                 likesCount: 14,
                 comments: {
                              1: { // comment object },
