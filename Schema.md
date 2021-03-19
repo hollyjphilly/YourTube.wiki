@@ -39,9 +39,9 @@ has_many :likes,
 * class_name: :Like
 
 has_many :liked_videos,
-* _insert correct thing about polymorphic associations here..._
 * through: :likes,
-* source: :likeable_id? :likeable_type?
+* source: :likeable,
+* source_type: :Video 
 
 has_many :subscriptions,
 * foreign_key: :subscriber_id,
@@ -143,6 +143,10 @@ has_many :likes,
 | likeable_type    | string  | not null, foreign key (videos, comments) |
 | created_at  | datetime | not null                                                  |
 | updated_at  | datetime | not null                                                  |
+
+belongs_to :user, 
+* foreign_key: :liker_id,
+* class_name: :User 
 
 belongs_to :likeable
 * polymorphic: true
